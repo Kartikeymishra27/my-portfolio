@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kartikey Mishra | Portfolio</title>
+  <meta name="description" content="Personal portfolio of Kartikey Mishra, B.Tech CSE-AIML student at KIET deemed to be university.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#home" class="logo">Kartikey<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <p class="eyebrow">B.Tech CSE-AIML, KIET deemd to be university</p>
+      <h1>Hi, I'm Kartikey Mishra.</h1>
+      <p class="lead">
+        I'm a first-year engineering student who likes building things that actually run.
+        Most of what I know, I picked up by breaking stuff and fixing it.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn">See my work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <p>
+          I'm from Lucknow and currently studying in Ghaziabad. I started writing code
+          in early school and have been shipping small projects on my own ever since,
+          long before college gave me a syllabus for it.
+        </p>
+        <p>
+          Outside of code I read a lot about Indian history, statecraft and geopolitics.
+          Oddly enough, it helps. Thinking about how systems hold together (or fall apart)
+          shows up in the way I design software too.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="chips">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git &amp; GitHub</li>
+        <li>AWS</li>
+      </ul>
+    </section>
+
+    <!-- EDUCATION + ACHIEVEMENTS -->
+    <section id="education">
+      <h2>Education &amp; achievements</h2>
+      <div class="two-col">
+        <div>
+          <h3>Education</h3>
+          <div class="item">
+            <strong>B.Tech, Computer Science &amp; Engineering AIML</strong>
+            <span>KIET deemed to be university, Ghaziabad</span>
+            <em>Currently in first year</em>
+          </div>
+          <div class="item">
+            <strong>School</strong>
+            <span>SKD Academy, Lucknow</span>
+          </div>
+        </div>
+        <div>
+          <h3>Achievements</h3>
+          <div class="item">
+            <strong>Head Boy</strong>
+            <span>SKD Academy, Lucknow. Led the student body through major school events.</span>
+          </div>
+          <div class="item">
+            <strong>Organised annual Day</strong>
+            <span>Also organised sports week, MUN.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="contact-intro">Got an idea, a question, or a bug to point out? Drop me a message.</p>
+
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name">
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+          <span class="error" id="messageError"></span>
+        </div>
+
+        <button type="submit" class="btn">Send message</button>
+        <p id="formStatus" class="status" role="status"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Kartikey Mishra&middot;
+      <a href="https://github.com/Kartikeymishra27" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
